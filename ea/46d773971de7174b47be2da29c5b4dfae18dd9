@@ -1,0 +1,19 @@
+docs/usage/key-concepts/minimum-release-age.md
+  s_6ecdc5df01e549::t_3107fc9c8e1fa1 788
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ea46d773971de7174b47be2da29c5b4dfae18dd9",
+  "prompts": {},
+  "sessions": {
+    "s_6ecdc5df01e549": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e965a5159ffei7BAyAvh5ulBe3",
+        "model": "muse-spark-1.3-contributor"
+      },
+      "human_author": "Emre Şafak <3928300+esafak@users.noreply.github.com>"
+    }
+  }
+}
